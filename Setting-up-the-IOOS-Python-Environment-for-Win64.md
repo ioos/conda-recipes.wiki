@@ -1,4 +1,4 @@
-#Quick Basic Set-Up.  
+#Basic Installation
 This installs the IOOS packages into your default anaconda environment
 
 * Download the free [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/). If given a choice, choose the Python 2.7 version.
