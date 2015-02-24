@@ -11,13 +11,13 @@ This installs the IOOS packages into your default anaconda environment
 
 5. Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/windows64_req.txt) to this folder.
 
-6. Install the required packages by typing:
+6. Add the IOOS binstar channel by typing:
 ```
 conda config --set show_channel_urls True
 conda config --add channels ioos -f
 ```
 
-7. Check to make sure the `ioos` channel is the only channel listed.
+7. Check to make sure the `ioos` channel is the only channel listed in addition to the continuum channels.
 ```
 conda info
 ```
