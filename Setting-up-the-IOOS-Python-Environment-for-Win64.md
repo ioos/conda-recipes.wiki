@@ -7,9 +7,9 @@ This installs and tests the IOOS packages in your default anaconda environment
 
 * Go to "Start=>All Programs" and open the Anaconda folder.  
 
-* Click on `Anaconda 64 Command Prompt`
+* Click on `Anaconda Command Prompt` or `Anaconda 64 Command Prompt` if you have both 64 and 32-bit versions installed.
 
-* Note what folder you are in. 
+* Note what folder the Anaconda Command Prompt starts in.
 
 * Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/windows64_req.txt) to this folder, calling it `windows64_req.txt`.
 
