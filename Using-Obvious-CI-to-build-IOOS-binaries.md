@@ -14,7 +14,11 @@ git clone https://github.com/ioos/conda-recipes.git
 obvci_conda_build_dir.py ./conda-recipes ioos --channel main
 ```
 
-The last command will build everything in the directory we just clone against the `ioos` channel.
+The last command will build everything in the directory we just clone against the `ioos` channel.  It is highly recommended that you remove any other channel from you conda config (e.g.: `conda config --add channels rsginell -f`) to avoid conflicts.
 
+If you are an IOOS binstar admin or you are building for your own personal repository you may want to upload the packages as you build.  `obvci_conda_build_dir.py` will do that for you if you set a `BINSTAR_TOKEN`.
 
-TODO:  Configure binstar TOKEN for automatic upload.
+```bash
+TOKEN=$(binstar auth -n NAME-OF-YOUR-TOKEN --max-age 22896000 -c --scopes api)
+export BINSTAR_TOKEN=$TOKEN
+```
