@@ -13,6 +13,13 @@ This installs the IOOS packages into your default anaconda environment
 
 * Add the IOOS binstar channel by typing:
 ```
+* Go to "Start=>All Programs=>Anaconda" and open the Ipython Notebook. 
+
+* Open [an example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/aa12c2b5e8a448bda780) and click the download button in the upper right.   
+
+* Click on "File=>Open" in the Ipython Notebook and open this file.
+
+* Click on "Cell=>All Output=>Clear" and then "Cell=>Run all" to see if it runs.
 conda config --set show_channel_urls True
 conda config --add channels ioos -f
 ```
