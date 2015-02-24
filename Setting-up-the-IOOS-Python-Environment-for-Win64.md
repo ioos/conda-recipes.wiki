@@ -34,7 +34,7 @@ conda config --remove channels rsignell --force
 conda install --file windows64_req.txt --yes
 ```
 
-##Test your installation:
+##Test your installation
 
 * Go to "Start=>All Programs=>Anaconda" and open the Ipython Notebook. 
 
