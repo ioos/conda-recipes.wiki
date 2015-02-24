@@ -1,6 +1,8 @@
 #Basic Installation
-This installs the IOOS packages into your default anaconda environment
 
+This installs and tests the IOOS packages in your default anaconda environment
+
+## Download and Configure
 * Download the free [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/). If given a choice, choose the Python 2.7 version.
 
 * Go to "Start=>All Programs" and open the Anaconda folder.  
@@ -13,7 +15,6 @@ This installs the IOOS packages into your default anaconda environment
 
 * Add the IOOS binstar channel by typing:
 ```
-
 conda config --set show_channel_urls True
 conda config --add channels ioos -f
 ```
@@ -33,7 +34,7 @@ conda config --remove channels rsignell --force
 conda install --file windows64_req.txt --yes
 ```
 
-Test your installation:
+##Test your installation:
 
 * Go to "Start=>All Programs=>Anaconda" and open the Ipython Notebook. 
 
