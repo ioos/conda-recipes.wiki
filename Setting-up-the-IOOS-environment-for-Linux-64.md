@@ -66,8 +66,10 @@ or
 ```
 wget https://github.com/ioos/system-test/archive/master.zip
 ```
+### Start the IPython Notebook server
 Launch the ipython notebook server (enabling the `--script` option which saves a python version of your notebook every time you save):
 ```bash
 ipython notebook --script
 ```
-Try running the notebooks!
+### Run the system-test notebooks
+Navigate to some sample notebooks and try running them.  
