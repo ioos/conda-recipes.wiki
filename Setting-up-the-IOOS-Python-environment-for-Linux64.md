@@ -14,7 +14,7 @@ chmod +x miniconda.sh
 
 ```bash
 ./miniconda.sh -b
-export PATH=/$HOME/miniconda/bin:$PATH
+export PATH=$HOME/miniconda/bin:$PATH
 conda update --yes conda
 ```
 
