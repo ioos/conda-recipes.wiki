@@ -1,4 +1,3 @@
-# Installation
 One approach for running Anaconda is to go to https://store.continuum.io/cshop/anaconda/ and download the Anaconda installer for Linux, which installs a large number of packages into a default environment.  We prefer to download just a minimal Anaconda (miniconda) and create our own environment using just the packages we need.  
 
 ## Download the latest version of miniconda
