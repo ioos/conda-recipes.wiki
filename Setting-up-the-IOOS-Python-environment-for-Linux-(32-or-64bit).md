@@ -4,8 +4,16 @@ One approach for running Anaconda is to go to https://store.continuum.io/cshop/a
 
 ### Download the latest version of miniconda
 
+For 64 bit:
 ```bash
 url=http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
+```
+or for 32-bit:
+```bash
+url=http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86.sh
+```
+then
+```
 wget $url -O miniconda.sh
 chmod +x miniconda.sh
 ```
@@ -41,7 +49,7 @@ conda config --remove channels rsignell --force
 
 ### Create the custom IOOS environment
 ```bash
-wget https://github.com/ioos/conda-recipes/blob/master/00_env_requirements/ioos/linux64_req.txt
+wget https://github.com/ioos/conda-recipes/blob/master/00_env_requirements/ioos/linux_req.txt
 conda create --yes -n IOOS --file req.txt python=2.7
 source activate IOOS
 ```
