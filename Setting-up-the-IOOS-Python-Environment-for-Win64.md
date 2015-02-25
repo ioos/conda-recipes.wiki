@@ -34,8 +34,10 @@ conda install --file windows64_req.txt --yes
 
 * From the Launcher, make sure that the ioos environment is selected, and then click the "launch" button next to the Ipython Notebook.  If you don't see the "launch" button, you need to click on "install" to install the app.
 
-* Once the Ipython Notebook is launched, you should see a list of directories and files, and near the top, instructions for importing a notebook.
+* Once the IPython Notebook is launched, you should see a list of directories and files, and near the top, instructions for importing a notebook.
 
-* Import the downloaded notebook (I prefer to drag the downloaded notebook onto the Ipython Notebook list). 
+* Import the downloaded notebook (I prefer to drag the downloaded notebook onto the IPython Notebook list). 
 
-* In the Iphython Notebook, click on "Cell=>All Output=>Clear" to clear the existing output, and then "Cell=>Run all" to see if the output is recreated.
+* In the IPython Notebook, click on "Cell=>All Output=>Clear" to clear the existing output, and then "Cell=>Run all" to see if the output is recreated.
+
+* Note: if the IOOS environment is selected in the launcher, all applications you launch from there will have the IOOS environment.   In the Anaconda command shell, you can activate the IOOS environment by typing `activate ioos` and deactivate it by typing `deactivate`.
