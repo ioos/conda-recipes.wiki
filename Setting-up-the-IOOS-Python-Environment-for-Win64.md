@@ -22,7 +22,7 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 * In the Launcher, click on "Environment" at the top, then "new environment" and in the "New Environment Name" box, type "ioos" and leave the python version at 2.7.  Click on "submit".   Then click on "Environment" again and make sure that "ioos" is selected. 
 
-Install the IOOS packages.  In the Anaconda command window, type:
+* Install the IOOS packages.  In the Anaconda command window, type:
 ```
 activate ioos
 conda install --file windows64_req.txt --yes
