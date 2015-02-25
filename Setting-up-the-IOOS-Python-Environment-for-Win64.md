@@ -25,7 +25,7 @@ One of the nice things about Anaconda is that you can easily create and switch b
 * Install the IOOS packages.  In the Anaconda command window, type:
 ```
 activate ioos
-conda install --file windows64_req.txt --yes
+conda install --file ioos_req_windows64.txt --yes
 ```
 
 ##Test your installation
