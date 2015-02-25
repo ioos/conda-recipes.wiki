@@ -49,7 +49,7 @@ source activate IOOS
 In case miniconda is not your main python, create an alias to add miniconda to the path and load the virtual environment with the command below.
 
 ```bash
-export PATH=/$HOME/miniconda/bin:$PATH && source activate IOOS
+export PATH=$HOME/miniconda/bin:$PATH && source activate IOOS
 ```
 
 ### Exiting the IOOS environment
