@@ -29,7 +29,7 @@ If miniconda will be your main python you should consider adding the line
 conda config --set show_channel_urls True
 conda config --add channels ioos -f
 ```
-## Make sure that other development channels are not present
+### Make sure that other development channels are not present
 Type
 ```bash
 conda info
