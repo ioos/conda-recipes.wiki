@@ -4,13 +4,12 @@ One approach for running Anaconda is to go to https://store.continuum.io/cshop/a
 
 ### Download the latest version of miniconda
 
-For 64 bit:
 ```bash
 url=http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
 ```
 then
 ```
-wget $url -O miniconda.sh
+curl $url -o miniconda.sh
 chmod +x miniconda.sh
 ```
 
