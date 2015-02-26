@@ -19,6 +19,7 @@ chmod +x miniconda.sh
 ./miniconda.sh -b
 export PATH=$HOME/miniconda/bin:$PATH
 conda update --yes conda
+conda install binstar
 ```
 
 If miniconda will be your main python you should consider adding the line
