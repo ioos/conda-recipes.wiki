@@ -10,7 +10,7 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 * Note what folder the Anaconda Command Prompt starts in.
 
-* Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/windows64_req.txt) to this folder, calling it `windows64_req.txt`.
+* Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_windows64.txt) to this folder, calling it `windows64_req.txt`.
 
 * In the Anaconda Command Prompt, type "launcher" to start the Anaconda Launcher
 
