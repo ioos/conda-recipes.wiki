@@ -1,4 +1,4 @@
-## About the IOOS Conda Recipes
+## The IOOS Python Environment
 The recipes here create conda packages useful to the IOOS community.  These packages are shared with the community at [Binstar.org](http://binstar.org/ioos). 
 
 For IOOS python users, we recommend the 
