@@ -30,13 +30,13 @@ conda install --file ioos_req_windows64.txt --yes
 
 ##Test your installation
 
-* Grab [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/aa12c2b5e8a448bda780) by opening the link, and then clicking the download button in the upper right to save the notebook to your computer.  
+* Grab [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/aa12c2b5e8a448bda780) and [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/bd095130fbbbd4dc3539) by opening the link, and then clicking the download button in the upper right to save the notebook to your computer.  
 
 * From the Launcher, make sure that the `ioos` environment is selected, and then click the `launch"`button to the right of the `ipython-notebook` app.  If you don't see the `launch` button, you need to click on `install` to install the app.
 
 * Once the Notebook is launched, you should see a list of directories and files, and near the top, instructions for importing a notebook.  Note that the `Ipython Notebook` has now changed it's name to `Jupyter`. 
 
-* Import the downloaded notebook (I prefer to drag the downloaded notebook onto the Notebook list). 
+* Import the downloaded notebooks (I prefer to drag the downloaded notebook onto the Notebook list). 
 
 * In the Notebook, click on `Cell=>All Output=>Clear` to clear the existing output, and then `Cell=>Run all` to see if the output is recreated.
 
