@@ -20,7 +20,7 @@ The recipes here are automatically built using
 [Obvious-CI](https://github.com/pelson/Obvious-CI/https://github.com/ioos/conda-recipes/blob/master/.travis.yml#L14-L31).
 
 Some bugs, like hard-coded paths, might surface when using these packages.
-If you encounter one,[raise an issue](https://github.com/ioos/conda-recipes/issues).
+If you encounter one, [raise an issue](https://github.com/ioos/conda-recipes/issues).
 
 
 Some bullets points:
