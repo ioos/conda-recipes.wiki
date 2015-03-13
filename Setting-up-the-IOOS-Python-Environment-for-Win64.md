@@ -42,7 +42,7 @@ conda install --file ioos_req_windows64.txt --yes
 
 1. In the Notebook, click on `Cell=>All Output=>Clear` to clear the existing output, and then `Cell=>Run all` to see if the output is recreated.
 
-## Additional notes
+### Additional notes
 * if the IOOS environment is selected in the launcher, all applications you launch from there will have the IOOS environment.   In the Anaconda command shell, you can activate the `ioos` environment by typing `activate ioos` and deactivate it by typing `deactivate`.
 
 * If you want to always have the notebook server start in the same location, you can go to the anaconda command prompt and type `ipython profile create` to create a default ipython notebook configuration file.  You can then type `ipython locate profile default` to find out the directory where the configuration file was created.  Go to this directory and edit the file `ipython_notebook_config.py`, setting the value of `c.NotebookApp.notebook_dir`. 
