@@ -1,5 +1,3 @@
-#Installation
-
 One of the nice things about Anaconda is that you can easily create and switch between custom environments that contain only the python packages you need.  So installation consists of creating a custom environment called "ioos" and then installing a collection of packages from the IOOS binstar channel into that environment.  Here's what you do:
 
 ###Install Anaconda (skip if you've already installed)
