@@ -2,27 +2,27 @@
 
 One of the nice things about Anaconda is that you can easily create and switch between custom environments that contain only the python packages you need.  So installation consists of creating a custom environment called "ioos" and then installing a collection of packages from the IOOS binstar channel into that environment.  Here's what you do:
 
-* __Install Anaconda__: Go to [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/) and click the "download Anaconda" button.  You need to enter your email address.   The next step is choosing your installer.  Choose the `Windows 64-bit Python 2.7 Graphical Installer`.  (Don't click the `I WANT PYTHON3.4` button).
+1.  __Install Anaconda__ : (skip to step 3 if you already have installed Anaconda). Go to [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/) and click the "download Anaconda" button.  You need to enter your email address.   The next step is choosing your installer.  Choose the `Windows 64-bit Python 2.7 Graphical Installer`.  (Don't click the `I WANT PYTHON3.4` button).
 
-* After downloading, run the install program, and choose either the "install just for me" or the "install for all users" option.  After successful install, go to "Start=>All Programs" and open the Anaconda folder.  
+2. After downloading, run the install program, and choose either the "install just for me" or the "install for all users" option.  After successful install, go to "Start=>All Programs" and open the Anaconda folder.  
 
-* Click on `Anaconda Command Prompt` to open an Anaconda Command Prompt Shell.
+3. Click on `Anaconda Command Prompt` to open an Anaconda Command Prompt Shell.
 
-* Note what folder the Anaconda Command Prompt starts in.
+4. Note what folder the Anaconda Command Prompt starts in.
 
-* Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_windows64.txt) to this folder, calling it `windows64_req.txt`.
+5. Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_windows64.txt) to this folder, calling it `windows64_req.txt`.
 
-* In the Anaconda Command Prompt, type "launcher" to start the Anaconda Launcher
+6. In the Anaconda Command Prompt, type "launcher" to start the Anaconda Launcher
 
-* In the Launcher, click on "Manage Channels" in the upper right.
+7. In the Launcher, click on "Manage Channels" in the upper right.
 
-* Type "ioos" into the text box, click on "Add Channel" and then click on "Submit".
+8. Type "ioos" into the text box, click on "Add Channel" and then click on "Submit".
 
-* You should have two channels only: `ioos` and `defaults`.  If you have additional channels, delete them.  If you don't have the `defaults` channel, add it.
+9. You should have two channels only: `ioos` and `defaults`.  If you have additional channels, delete them.  If you don't have the `defaults` channel, add it.
 
-* In the Launcher, click on "Environment" at the top, then "new environment" and in the "New Environment Name" box, type "ioos" and leave the python version at 2.7.  Click on "submit".   Then click on "Environment" again and make sure that "ioos" is selected. 
+10. In the Launcher, click on "Environment" at the top, then "new environment" and in the "New Environment Name" box, type "ioos" and leave the python version at 2.7.  Click on "submit".   Then click on "Environment" again and make sure that "ioos" is selected. 
 
-* Install the IOOS packages.  In the Anaconda command window, type:
+11. Install the IOOS packages.  In the Anaconda command window, type:
 ```
 activate ioos
 conda install --file ioos_req_windows64.txt --yes
