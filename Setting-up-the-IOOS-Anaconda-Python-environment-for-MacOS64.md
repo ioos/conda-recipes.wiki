@@ -1,8 +1,15 @@
 
 ## Installing the IOOS Anaconda Environment
-One approach for running Anaconda is to go to https://store.continuum.io/cshop/anaconda/ and download the Anaconda installer for Linux, which installs a large number of packages into a default environment.  We prefer to download just a minimal Anaconda (miniconda) and create our own environment using just the packages we need.  
+One approach for running Anaconda is to go to https://store.continuum.io/cshop/anaconda/ and download the Anaconda installer for OS-X, which installs a large number of packages into a default environment.  We prefer to download just a minimal Anaconda (miniconda) and create our own environment using just the packages we need.  
+
+NOTE:
+These instruction require a small use of the "unix" command line. You will need to run them in the "Terminal" application, which can be found in: `Applications\Utilities\Terminal.app`. It is recommended that you familiarize yourself with using the terminal on OS-X, at least a little bit. herre is one starting point: http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line (there are many others -- google is your friend)
 
 ### Download the latest version of miniconda
+
+NOTE: You can also do a point and click download of the installer by going to this page:
+
+http://conda.pydata.org/miniconda.html
 
 ```bash
 url=http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
@@ -27,7 +34,12 @@ If miniconda will be your main python you should consider adding the line
 
 `export PATH=$HOME/miniconda/bin:$PATH`
 
- to your `.bashrc` or similar.
+to your `.bash_profile` file. To do that, open `~/.bash_profile` in a text editor -- an easy one to use on the Mac is nano:
+
+```bash
+nano ~/.bash_profile
+```
+Add the above line to the end of that file, hit `ctrl+x` to quit (`y` to save).
 
 ### Add the IOOS binstar channel to your channel list
 ```bash
