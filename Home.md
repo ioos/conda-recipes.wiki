@@ -13,7 +13,13 @@ as the easiest way to get all the custom packages needed to run the IOOS system 
 ## Testing the environment
 12. Grab [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/aa12c2b5e8a448bda780) and [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/bd095130fbbbd4dc3539) by opening the link, and then clicking the download button in the upper right to save the notebook to your computer.  
 
-13. From the Launcher, make sure that the `ioos` environment is selected, and then click the `launch"`button to the right of the `ipython-notebook` app.  If you don't see the `launch` button, you need to click on `install` to install the app.
+1.   On a linux or mac terminal window, you can activate the `ioos` environment by typing `source activate ioos` and deactivate it by typing `source deactivate`. On windows, you can open an Anaconda command prompt (in the Anaconda programs folder) and type `activate ioos` to activate the ioos environment, or type `deactivate` to deactivate. 
+
+1. if you don't have the Anaconda launcher installed, type `conda install launcher` to install it.
+
+1. Click on the launcher icon to start the launcher application, or just type 'launcher'
+
+1. From the Launcher, make sure that the `ioos` environment is selected, and then click the `launch"`button to the right of the `ipython-notebook` app.  If you don't see the `launch` button, you need to click on `install` to install the app.  
 
 1. Once the Notebook is launched, you should see a list of directories and files, and near the top, instructions for importing a notebook.  Note that the `Ipython Notebook` has now changed it's name to `Jupyter`. 
 
@@ -23,7 +29,7 @@ as the easiest way to get all the custom packages needed to run the IOOS system 
 
 ## Customizing the notebook settings
 
-* if the IOOS environment is selected in the launcher, all applications you launch from there will have the IOOS environment.   In the Anaconda command shell, you can activate the `ioos` environment by typing `activate ioos` and deactivate it by typing `deactivate`.
+* if the IOOS environment is selected in the launcher, all applications you launch from there will have the IOOS environment.   On a linux or mac terminal window, you can activate the `ioos` environment by typing `source activate ioos` and deactivate it by typing `source deactivate`. On windows, you can open an Anaconda command prompt (in the Anaconda programs folder) and type `activate ioos` to activate the ioos environment, or type `deactivate` to deactivate. 
 
 * If you want to always have the notebook server start in the same location, you can go to the anaconda command prompt and type `ipython profile create` to create a default ipython notebook configuration file.  You can then type `ipython locate profile default` to find out the directory where the configuration file was created.  Go to this directory and edit the file `ipython_notebook_config.py`, setting the value of `c.NotebookApp.notebook_dir`. 
 
