@@ -13,11 +13,9 @@ as the easiest way to get all the custom packages needed to run the IOOS system 
 ## Testing the environment
 12. Grab [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/aa12c2b5e8a448bda780) and [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/bd095130fbbbd4dc3539) by opening the link, and then clicking the download button in the upper right to save the notebook to your computer.  
 
-1.   On a linux or mac terminal window, you can activate the `ioos` environment by typing `source activate ioos` and deactivate it by typing `source deactivate`. On windows, you can open an Anaconda command prompt (in the Anaconda programs folder) and type `activate ioos` to activate the ioos environment, or type `deactivate` to deactivate. 
+1. If you don't have the Anaconda launcher installed, type `conda install launcher` to install it.
 
-1. if you don't have the Anaconda launcher installed, type `conda install launcher` to install it.
-
-1. Click on the launcher icon to start the launcher application, or just type 'launcher'
+1. Click on the launcher icon to start the launcher application, or just type 'launcher'.  
 
 1. From the Launcher, make sure that the `ioos` environment is selected, and then click the `launch"`button to the right of the `ipython-notebook` app.  If you don't see the `launch` button, you need to click on `install` to install the app.  
 
