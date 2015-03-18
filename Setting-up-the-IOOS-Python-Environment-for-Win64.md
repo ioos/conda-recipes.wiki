@@ -30,3 +30,5 @@ activate ioos
 conda install --file ioos_req_windows64.txt --yes
 ```
 
+### Test the Environment
+https://github.com/ioos/conda-recipes/wiki#test
