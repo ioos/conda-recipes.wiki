@@ -21,8 +21,7 @@ as the easiest way to get all the custom packages needed to run the IOOS system 
 Some bugs, like hard-coded paths, might surface when using these packages.
 If you encounter this or other problems, [raise an issue](https://github.com/ioos/conda-recipes/issues).
 
-#### Acknowledgement
-The recipes here are automatically built using
+**Acknowledgement**: The recipes here are automatically built using
 [Travis-CI](https://travis-ci.org/ioos/conda-recipes) with the assistance of
 [Obvious-CI](https://github.com/pelson/Obvious-CI/https://github.com/ioos/conda-recipes/blob/master/.travis.yml#L14-L31).
 
