@@ -13,7 +13,7 @@ as the easiest way to get all the custom packages needed to run the IOOS system 
 ### Test
 * https://github.com/ioos/conda-recipes/wiki/Testing-the-IOOS-environment
 
-### Customize (optional)
+### Customize 
 * https://github.com/ioos/conda-recipes/wiki/Customizing-the-notebook-settings
 
 ### Get Help
