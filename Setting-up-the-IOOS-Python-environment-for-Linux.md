@@ -64,3 +64,6 @@ export PATH=$HOME/miniconda/bin:$PATH && source activate IOOS
 ```bash
 source deactivate
 ```
+
+### Test the Environment
+https://github.com/ioos/conda-recipes/wiki#test
