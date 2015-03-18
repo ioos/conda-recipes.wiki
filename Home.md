@@ -11,12 +11,6 @@ as the easiest way to get all the custom packages needed to run the IOOS system 
 * Install on [Mac OS X](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Anaconda-Python-environment-for-MacOS64)
 
 
-
-## Additional information on why we suggest Anaconda
-Anaconda users can just `conda install`, which installs not only binary packages for their platform, but the binary libraries they depend on.  So it's easier than `pip install` and, thanks to binary relocation, more powerful than python wheels.  System-level installation of libraries and admin
-privileges are not required.  Check out
-[Travis Oliphant's blog piece](http://technicaldiscovery.blogspot.com/2013/12/why-i-promote-conda.html) for more info.
-
 The recipes here are automatically built using
 [Travis-CI](https://travis-ci.org/ioos/conda-recipes) with the assistance of
 [Obvious-CI](https://github.com/pelson/Obvious-CI/https://github.com/ioos/conda-recipes/blob/master/.travis.yml#L14-L31).
@@ -24,6 +18,4 @@ The recipes here are automatically built using
 Some bugs, like hard-coded paths, might surface when using these packages.
 If you encounter one, [raise an issue](https://github.com/ioos/conda-recipes/issues).
 
-
-Some bullets points:
 
