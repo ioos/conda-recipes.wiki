@@ -58,15 +58,15 @@ conda config --remove channels rsignell --force
 
 ### Create the custom IOOS environment
 ```bash
-curl -o ioos_req.txt https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req.txt
-conda create --yes -n IOOS --file ioos_req.txt python=2.7
-source activate IOOS
+curl -o ioos_exact_req.txt https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_exact_mac_osx.txt
+conda create --yes -n ioos --file ioos_exact_req.txt python=2.7
+source activate ioos
 ```
 
 In case miniconda is not your main python, create an alias to add miniconda to the path and load the virtual environment with the command below.
 
 ```bash
-export PATH=$HOME/miniconda/bin:$PATH && source activate IOOS
+export PATH=$HOME/miniconda/bin:$PATH && source activate ioos
 ```
 
 ### Exiting the IOOS environment
