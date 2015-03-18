@@ -11,6 +11,8 @@ NOTE: You can also do a point and click download of the installer by going to th
 
 http://conda.pydata.org/miniconda.html
 
+
+
 ```bash
 url=http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
 ```
@@ -73,3 +75,6 @@ export PATH=$HOME/miniconda/bin:$PATH && source activate ioos
 ```bash
 source deactivate
 ```
+
+### Test the Environment
+https://github.com/ioos/conda-recipes/wiki#test
