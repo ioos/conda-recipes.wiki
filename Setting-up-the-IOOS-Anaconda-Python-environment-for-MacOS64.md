@@ -3,7 +3,7 @@
 One approach for running Anaconda is to go to https://store.continuum.io/cshop/anaconda/ and download the Anaconda installer for OS-X, which installs a large number of packages into a default environment.  We prefer to download just a minimal Anaconda (miniconda) and create our own environment using just the packages we need.  
 
 NOTE:
-These instruction require a small use of the "unix" command line. You will need to run them in the "Terminal" application, which can be found in: `Applications\Utilities\Terminal.app`. It is recommended that you familiarize yourself with using the terminal on OS-X, at least a little bit. herre is one starting point: http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line (there are many others -- google is your friend)
+These instructions require use of the Unix command line. You will need to run them in the "Terminal" application, which can be found in: `Applications\Utilities\Terminal.app`. It is recommended that you familiarize yourself with using the terminal on OS-X, at least a little bit. Here is one starting point: http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line 
 
 ### Download the latest version of miniconda
 
