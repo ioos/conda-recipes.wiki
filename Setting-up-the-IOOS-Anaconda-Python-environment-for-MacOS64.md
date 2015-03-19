@@ -32,16 +32,7 @@ conda config --add channels defaults -f
 conda install binstar
 ```
 
-If miniconda will be your main python you should consider adding the line
 
-`export PATH=$HOME/miniconda/bin:$PATH`
-
-to your `.bash_profile` file. To do that, open `~/.bash_profile` in a text editor -- an easy one to use on the Mac is nano:
-
-```bash
-nano ~/.bash_profile
-```
-Add the above line to the end of that file, hit `ctrl+x` to quit (`y` to save).
 
 ### Add the IOOS binstar channel to your channel list
 ```bash
@@ -65,11 +56,17 @@ conda create --yes -n ioos --file ioos_exact_req.txt python=2.7
 source activate ioos
 ```
 
-In case miniconda is not your main python, create an alias to add miniconda to the path and load the virtual environment with the command below.
-
-```bash
+If you would like the python ioos environment to be the default, add:
+```
 export PATH=$HOME/miniconda/bin:$PATH && source activate ioos
 ```
+
+to your `.bash_profile` file. To do that, open `~/.bash_profile` in a text editor -- an easy one to use on the Mac is nano:
+
+```bash
+nano ~/.bash_profile
+```
+Add the above line to the end of that file, hit `ctrl+x` to quit (`y` to save).
 
 ### Exiting the IOOS environment
 ```bash
