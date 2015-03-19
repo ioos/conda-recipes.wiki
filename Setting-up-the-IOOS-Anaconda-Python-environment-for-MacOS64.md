@@ -52,13 +52,13 @@ conda config --remove channels rsignell --force
 ### Create the custom IOOS environment
 ```bash
 curl -o ioos_exact_req.txt https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_exact_mac_osx.txt
-conda create --yes -n ioos --file ioos_exact_req.txt python=2.7
-source activate ioos
+conda create --yes -n IOOS --file ioos_exact_req.txt python=2.7
+source activate IOOS
 ```
 
 If you would like the python ioos environment to be the default, add:
 ```
-export PATH=$HOME/miniconda/bin:$PATH && source activate ioos
+export PATH=$HOME/miniconda/bin:$PATH && source activate IOOS
 ```
 
 to your `.bash_profile` file. To do that, open `~/.bash_profile` in a text editor -- an easy one to use on the Mac is nano:
