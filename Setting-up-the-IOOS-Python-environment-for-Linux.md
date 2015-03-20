@@ -36,11 +36,11 @@ If miniconda will be your main python you should consider adding the line
 conda config --set show_channel_urls True
 
 ### Add the IOOS binstar channel to your channel list
-Use this channel unless you are on an older system:
+Use this channel for NEWER systems:
 ```bash
 conda config --add channels ioos -f
 ```
-If you are on an older system (RHEL6, for example), use this channel:
+Use this channel for OLDER (RHEL6, for example) systems:
 ```bash
 conda config --add channels ioos-rhel6 -f
 ```
