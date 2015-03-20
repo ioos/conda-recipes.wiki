@@ -74,4 +74,5 @@ source deactivate
 ```
 
 ### Test the Environment
+This has been tested on Mac OS X [10.9.5, 10.10.2], but test on your system: 
 https://github.com/ioos/conda-recipes/wiki#test
