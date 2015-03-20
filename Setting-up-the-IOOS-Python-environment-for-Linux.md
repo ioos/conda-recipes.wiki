@@ -44,6 +44,8 @@ Use this channel for OLDER (RHEL6, for example) systems:
 ```bash
 conda config --add channels ioos-rhel6 -f
 ```
+If you are unsure, try the channel for newer systems, and if you get errors when you try to run the sample notebooks, try the channel for older systems.  The channel for older systems needs to be updated manually, and therefore may not always be as recent as the channel for newer systems. 
+
 ### Make sure that other development channels are not present
 Type
 ```bash
