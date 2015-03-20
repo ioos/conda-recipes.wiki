@@ -17,7 +17,10 @@ conda config --add channels ioos -f
 ```bash
 conda clean --tarballs --index-cache --packages --source-cache -y
 ```
-
+* Remove the source code from the build directory.  This will be system dependent, but for example:
+```bash
+rm /home/testbed/anaconda/conda-bld/linux-64/*
+```
 * Install obvious-ci
 ```bash
 conda install -c ioos obvious-ci
