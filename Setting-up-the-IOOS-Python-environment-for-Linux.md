@@ -32,10 +32,17 @@ If miniconda will be your main python you should consider adding the line
 
  to your `.bashrc` or similar.
 
-### Add the IOOS binstar channel to your channel list
-```bash
+### Tell conda to show channel urls
 conda config --set show_channel_urls True
+
+### Add the IOOS binstar channel to your channel list
+Use this channel unless you are on an older system:
+```bash
 conda config --add channels ioos -f
+```
+If you are on an older system (RHEL6, for example), use this channel:
+```bash
+conda config --add channels ioos-rhel6 -f
 ```
 ### Make sure that other development channels are not present
 Type
