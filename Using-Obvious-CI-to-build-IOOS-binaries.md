@@ -37,5 +37,8 @@ export BINSTAR_TOKEN=$TOKEN
 ```bash
 obvci_conda_build_dir.py ./conda-recipes ioos --channel main
 ```
-
+or if building for another channel, such as `ioos-rhel6` like this:
+```bash
+obvci_conda_build_dir.py ./conda-recipes ioos-rhel6 --channel main
+```
 
