@@ -33,7 +33,7 @@ TOKEN=$(binstar auth -n NAME-OF-YOUR-TOKEN --max-age 22896000 -c --scopes api)
 export BINSTAR_TOKEN=$TOKEN
 ```
 
-* Build all the packages in conda-recipes (and upload to ioos channel if token is set):  
+* Build all the packages in conda-recipes (and upload to `ioos` channel if `BINSTAR_TOKEN` is set):  
 ```bash
 obvci_conda_build_dir.py ./conda-recipes ioos --channel main
 ```
