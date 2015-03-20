@@ -3,8 +3,7 @@
 
 Using Obvious-CI, the single script `obvci_conda_build_dir.py` can build all binaries in the repository, ordered by their dependency.  Note that `obvci_conda_build_dir.py` reads the packages that are already on the channels and does not build if they are the same.
 
-###Pre-script setup
-
+###Instructions
 * Type `conda info` to see what channels you have.  Remove any channels from your conda config that are not from continuum.  For example, if you see a channel called `rsignell`, remove it like this:
 ```bash
 conda config --remove channels rsignell -f
