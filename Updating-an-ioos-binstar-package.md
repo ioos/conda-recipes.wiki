@@ -1,1 +1,0 @@
-First update the version number in the `.yaml` file
