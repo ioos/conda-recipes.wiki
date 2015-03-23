@@ -25,9 +25,9 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 ### Install the IOOS packages. 
 
-1. Open an Anaconda command prompt window and see what directory you are in
+1. Open an Anaconda command prompt window and see what directory you are in, e.g. `c:\programs\anaconda`.
 
-2. Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_windows64.txt) calling it `ioos_win64_req.txt`.
+2. Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_windows64.txt) into this directory, and call it `ioos_win64_req.txt`.
 
 
 3. In the Anaconda command prompt type:
