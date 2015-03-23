@@ -45,3 +45,11 @@ or if building for another channel, such as `ioos-rhel6` like this:
 obvci_conda_build_dir.py ./conda-recipes ioos-rhel6 --channel main
 ```
 
+* If you only have one specific package you want to build and upload, you can do
+```
+cd conda-recipes
+conda build iris
+conda info   # note the package cache dir
+ls <conda-package-cache-dir>
+binstar upload -u ioos --channel main /home/rsignell/anaconda/pkgs/iris-1.7.4.dev-np19py27_0.tar.bz2
+```
