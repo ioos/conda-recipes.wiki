@@ -20,9 +20,11 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 8. Type "ioos" into the text box, click on "Add Channel".  You should have two channels only: `ioos` and `defaults`.  Click on "Submit". If you have additional channels, delete them.  If you don't have the `defaults` channel, add it.
 
-10. In the Launcher, click on "Environment" at the top, then "new environment" and in the "New Environment Name" box, type "ioos" and leave the python version at 2.7.  Click on "submit".   Then click on "Environment" again and make sure that "ioos" is selected. 
+1. In the Launcher, click on "Environment" at the top, then "new environment" and in the "New Environment Name" box, type "ioos" and leave the python version at 2.7.  Click on "submit".   
 
-11. Install the IOOS packages.  In the Anaconda command window, type:
+1. Then click on "Environment" again and make sure that "ioos" is selected. 
+
+1. Install the IOOS packages.  In the Anaconda command window, type:
 ```
 activate ioos
 conda install --file ioos_req_windows64.txt --yes
