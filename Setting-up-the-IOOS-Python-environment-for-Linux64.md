@@ -35,6 +35,13 @@ Use this channel for NEWER systems:
 ```bash
 conda config --add channels ioos -f
 ```
+
+### If the above step fails and doing "conda info" does not show continuum packages
+Then add default packages:
+```bash
+conda config --add channels defaults -f
+```
+
 Use this channel for OLDER (RHEL6, for example) systems:
 ```bash
 conda config --add channels ioos-rhel6 -f
