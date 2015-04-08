@@ -43,8 +43,8 @@ conda config --add channels defaults -f
 ```
 ### The resulting conda install should look like, For instance: 
 
-Current conda install:
 ```bash
+Current conda install:
              platform : linux-64
         conda version : 3.10.1
   conda-build version : 1.8.2
