@@ -41,6 +41,32 @@ Then add default packages:
 ```bash
 conda config --add channels defaults -f
 ```
+### The resulting conda install should look like, For instance: 
+
+Current conda install:
+```bash
+             platform : linux-64
+        conda version : 3.10.1
+  conda-build version : 1.8.2
+       python version : 2.7.9.final.0
+     requests version : 2.6.0
+     root environment : /usr/local/anaconda  (read only)
+  default environment : /usr/local/anaconda
+     envs directories : /home/gadar/.conda/envs
+                        /home/gadar/envs
+                        /usr/local/anaconda/envs
+        package cache : /home/gadar/.conda/envs/.pkgs
+                        /home/gadar/envs/.pkgs
+                        /usr/local/anaconda/pkgs
+         channel URLs : https://repo.continuum.io/pkgs/free/linux-64/
+                        https://repo.continuum.io/pkgs/free/noarch/
+                        https://repo.continuum.io/pkgs/pro/linux-64/
+                        https://repo.continuum.io/pkgs/pro/noarch/
+                        https://conda.binstar.org/ioos/linux-64/
+                        https://conda.binstar.org/ioos/noarch/
+          config file : /home/gadar/.condarc
+    is foreign system : False
+```
 
 Use this channel for OLDER (RHEL6, for example) systems:
 ```bash
