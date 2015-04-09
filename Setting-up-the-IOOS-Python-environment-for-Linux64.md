@@ -23,9 +23,6 @@ If miniconda will be your main python you should consider adding the line to you
 export PATH=$HOME/miniconda/bin:$PATH
 ```
 
-### Tell conda to show channel urls
-
-
 ### Add the IOOS binstar channel to your channel list
 Use this channel for NEWER systems:
 ```bash
