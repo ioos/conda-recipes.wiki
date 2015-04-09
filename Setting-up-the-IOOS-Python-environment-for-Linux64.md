@@ -6,7 +6,7 @@ One approach for running Anaconda is to go to https://store.continuum.io/cshop/a
 
 ```bash
 url=http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
-
+```
 then
 ```
 wget $url -O miniconda.sh
@@ -22,10 +22,10 @@ conda update --yes conda
 ```
 
 If miniconda will be your main python you should consider adding the line
-
-`export PATH=$HOME/miniconda/bin:$PATH`
-
- to your `.bashrc` or similar.
+```
+export PATH=$HOME/miniconda/bin:$PATH
+```
+to your `.bashrc` or similar.
 
 ### Tell conda to show channel urls
 conda config --set show_channel_urls True
@@ -36,12 +36,18 @@ Use this channel for NEWER systems:
 conda config --add channels ioos -f
 ```
 
-### If the above step fails and doing "conda info" does not show continuum packages
-Then add default packages:
+Use this channel for OLDER (RHEL6, for example) systems:
 ```bash
-conda config --add channels defaults -f
+conda config --add channels ioos-rhel6 -f
 ```
-### The resulting conda install should look like, For instance: 
+If you are unsure, try the channel for newer systems, and if you get errors when you try to run the sample notebooks, try the channel for older systems.  The channel for older systems needs to be updated manually, and therefore may not always be as recent as the channel for newer systems. 
+
+### Make sure your channels are correct
+To see what channels Anaconda will download packages from, type:
+```bash
+conda info
+```
+and look at the channel URLs.    You should see only channels from Continuum and the `ioos` or `ioos-rhel6` channels.   It should look something like this:
 
 ```bash
 Current conda install:
@@ -68,18 +74,12 @@ Current conda install:
     is foreign system : False
 ```
 
-Use this channel for OLDER (RHEL6, for example) systems:
+If you don't see the continuum channels, add them by typing: 
 ```bash
-conda config --add channels ioos-rhel6 -f
+conda config --add channels defaults --force
 ```
-If you are unsure, try the channel for newer systems, and if you get errors when you try to run the sample notebooks, try the channel for older systems.  The channel for older systems needs to be updated manually, and therefore may not always be as recent as the channel for newer systems. 
 
-### Make sure that other development channels are not present
-Type
-```bash
-conda info
-```
-and look at the channel URLs.  If you see channels like `rsignell` and `ocefpaf`, remove them using commands like:
+If you see additional channels like `rsignell` and `ocefpaf`, remove them using commands like:
 ```bash 
 conda config --remove channels rsignell --force
 ```
