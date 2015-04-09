@@ -10,7 +10,7 @@ wget $url -O miniconda.sh
 chmod +x miniconda.sh
 ```
 
-### Install, add to path and update
+### Install
 
 ```bash
 ./miniconda.sh -b
