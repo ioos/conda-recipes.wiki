@@ -6,9 +6,6 @@ One approach for running Anaconda is to go to https://store.continuum.io/cshop/a
 
 ```bash
 url=http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
-```
-then
-```
 wget $url -O miniconda.sh
 chmod +x miniconda.sh
 ```
