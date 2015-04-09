@@ -18,14 +18,13 @@ export PATH=$HOME/miniconda/bin:$PATH
 conda update --yes conda
 ```
 
-If miniconda will be your main python you should consider adding the line
+If miniconda will be your main python you should consider adding the line to your `.bashrc` or similar:
 ```
 export PATH=$HOME/miniconda/bin:$PATH
 ```
-to your `.bashrc` or similar.
 
 ### Tell conda to show channel urls
-conda config --set show_channel_urls True
+
 
 ### Add the IOOS binstar channel to your channel list
 Use this channel for NEWER systems:
@@ -42,6 +41,7 @@ If you are unsure, try the channel for newer systems, and if you get errors when
 ### Make sure your channels are correct
 To see what channels Anaconda will download packages from, type:
 ```bash
+conda config --set show_channel_urls True
 conda info
 ```
 and look at the channel URLs.    You should see only channels from Continuum and the `ioos` or `ioos-rhel6` channels.   It should look something like this:
