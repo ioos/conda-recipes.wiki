@@ -13,11 +13,6 @@ export PATH=$HOME/miniconda/bin:$PATH
 conda update --yes conda
 ```
 
-If miniconda will be your main python you should consider adding the line to your `.bashrc` or similar:
-```
-export PATH=$HOME/miniconda/bin:$PATH
-```
-
 ### Add the IOOS binstar channel to your channel list
 Use this channel for NEWER systems:
 ```bash
@@ -73,23 +68,24 @@ If you see additional channels like `rsignell` and `ocefpaf`, remove them using 
 conda config --remove channels rsignell --force
 ```
 
-### Create the custom IOOS environment
+### Create the IOOS environment
 ```bash
 wget https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req.txt
 conda create --yes -n IOOS --file ioos_req.txt python=2.7
 source activate IOOS
 ```
+### Test the IOOS Environment
+https://github.com/ioos/conda-recipes/wiki#test
 
-In case miniconda is not your main python, create an alias to add miniconda to the path and load the virtual environment with the command below.
-
+### Make the IOOS Environment your default
+If you want this Anaconda IOOS python environment whenever you log in, add the following line to your `.bashrc` file:
 ```bash
 export PATH=$HOME/miniconda/bin:$PATH && source activate IOOS
 ```
 
 ### Exiting the IOOS environment
+If you want to leave the IOOS environment and return to the default Anaconda environment, you can type
 ```bash
 source deactivate
 ```
 
-### Test the Environment
-https://github.com/ioos/conda-recipes/wiki#test
