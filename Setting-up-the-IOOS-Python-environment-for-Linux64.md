@@ -2,7 +2,7 @@
 ## Installing the IOOS Anaconda Environment
 One approach for running Anaconda is to go to https://store.continuum.io/cshop/anaconda/ and download the Anaconda installer for Linux, which installs a large number of packages into a default environment.  We prefer to download just a minimal Anaconda (miniconda) and create our own environment using just the packages we need.  
 
-### Download the latest version of miniconda
+### Install Miniconda 
 
 ```bash
 url=http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
