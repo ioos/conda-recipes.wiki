@@ -17,3 +17,4 @@ c.NotebookApp.notebook_dir = '/home/rsignell/my_notebooks'
 Type `ipython locate profile "profilename"` to find out the directory where the configuration file is in.
 Edit the changes in the configuration file as mentioned in the bullet points above. In order for the profile changes to get activated, type in 
 `ipython notebook --profile=taran`. Detailed instructions for making customized profile to have custom environment are described here: https://ipython.org/ipython-doc/dev/config/intro.html
+***
