@@ -11,3 +11,9 @@ On Mac and linux, the line will look like this:
 c.NotebookApp.notebook_dir = '/home/rsignell/my_notebooks'
 ```
 * If you want to track your notebooks on github, you might want to set up the notebook server to create regular `.py` python versions of your notebooks (in addition to the `.ipynb` format that gets saved by default).  The instructions for this are here: http://stackoverflow.com/a/25765194/2005869
+
+* Another option that allows to create your customized environment is to create your own profile rather than changing the default profile. This can allow users to have multiple environments on a single machine. The steps to edit the configuration file remain similar to ones explained above for the default profile. To create your own profile type
+`ipython create profile "profilename"`
+Type `ipython locate profile "profilename"` to find out the directory where the configuration file is in.
+Edit the changes in the configuration file. In order for the profile changes to get activated, type in 
+`ipython notebook --profile=taran`. Detailed instructions for making customized profile to have custom environment are described here: https://ipython.org/ipython-doc/dev/config/intro.html
