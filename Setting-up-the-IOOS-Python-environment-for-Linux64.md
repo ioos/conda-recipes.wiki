@@ -14,16 +14,9 @@ conda update --yes conda
 ```
 
 ### Add the IOOS binstar channel to your channel list
-Use this channel for NEWER systems:
 ```bash
 conda config --add channels ioos -f
 ```
-
-Use this channel for OLDER (RHEL6, for example) systems:
-```bash
-conda config --add channels ioos-rhel6 -f
-```
-If you are unsure, try the channel for newer systems, and if you get errors when you try to run the sample notebooks, try the channel for older systems.  The channel for older systems needs to be updated manually, and therefore may not always be as recent as the channel for newer systems. 
 
 ### Make sure your channels are correct
 To see what channels Anaconda will download packages from, type:
@@ -31,7 +24,7 @@ To see what channels Anaconda will download packages from, type:
 conda config --set show_channel_urls True
 conda info
 ```
-and look at the channel URLs.    You should see only channels from Continuum and the `ioos` or `ioos-rhel6` channels.   It should look something like this:
+and look at the channel URLs.    You should see the default channels from Continuum and the `ioos` channel.   It should look something like this:
 
 ```bash
 Current conda install:
@@ -58,7 +51,7 @@ Current conda install:
     is foreign system : False
 ```
 
-If you don't see the continuum channels, add them by typing: 
+If you don't see the default continuum channels, add them by typing: 
 ```bash
 conda config --add channels defaults --force
 ```
