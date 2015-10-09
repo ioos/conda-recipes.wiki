@@ -1,4 +1,4 @@
-One of the nice things about Anaconda is that you can easily create and switch between custom environments that contain only the python packages you need.  So installation consists of creating a custom environment called "ioos" and then installing a collection of packages from the IOOS binstar channel into that environment.  Here's what you do:
+One of the nice things about Anaconda is that you can easily create and switch between custom environments that contain only the python packages you need.  So installation consists of creating a custom environment called "ioos" and then installing a collection of packages from the IOOS anaconda channel into that environment.  Here's what you do:
 
 ###Install Anaconda (skip if you've already installed)
 
@@ -27,14 +27,14 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 1. Open an Anaconda command prompt window and see what directory you are in, e.g. `c:\programs\anaconda`.
 
-2. Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_windows64.txt) into this directory, and call it `ioos_req_windows64.txt`.  You could do this by right-mouse clicking and saving the file, by cut and pasting the lines into a text editor, or if you are a windows command line fan, by starting PowerShell and typing the following command, substituting your anaconda directory in the name of the destination filename: 
-`(New-Object System.Net.WebClient).DownloadString("https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_windows64.txt","c:\programs\anaconda-64\ioos_req_windows64.txt")`
+2. Download the [Windows requirements file](https://raw.githubusercontent.com/ioos/conda-recipes/master/requirements.txt) into this directory, and call it `requirements.txt`.  You could do this by right-mouse clicking and saving the file, by cut and pasting the lines into a text editor, or if you are a windows command line fan, by starting PowerShell and typing the following command, substituting your anaconda directory in the name of the destination filename: 
+`(New-Object System.Net.WebClient).DownloadString("https://raw.githubusercontent.com/ioos/conda-recipes/master/requirements.txt","c:\programs\anaconda-64\requirements.txt")`
 
 
 3. In the Anaconda command prompt type:
 ```
 activate ioos
-conda install --file ioos_req_windows64.txt --yes
+conda install --file requirements.txt --yes
 ```
 
 ### Test the Environment
