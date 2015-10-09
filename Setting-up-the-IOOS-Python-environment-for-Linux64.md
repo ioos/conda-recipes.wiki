@@ -59,8 +59,8 @@ conda config --remove channels rsignell --force
 
 ### Create the IOOS environment
 ```bash
-wget https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req.txt
-conda create --yes -n IOOS --file ioos_req.txt python=2.7
+wget https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml
+conda env create environment.yml
 source activate IOOS
 ```
 ### Test the IOOS Environment
@@ -77,4 +77,3 @@ If you want to leave the IOOS environment and return to the default Anaconda env
 ```bash
 source deactivate
 ```
-
