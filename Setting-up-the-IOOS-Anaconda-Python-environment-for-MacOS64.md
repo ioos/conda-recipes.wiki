@@ -29,12 +29,11 @@ chmod +x miniconda.sh
 export PATH=$HOME/miniconda/bin:$PATH
 conda update --yes conda
 conda config --add channels defaults -f
-conda install binstar
 ```
 
 
 
-### Add the IOOS binstar channel to your channel list
+### Add the IOOS anaconda channel to your channel list
 ```bash
 conda config --set show_channel_urls True
 conda config --add channels ioos -f
