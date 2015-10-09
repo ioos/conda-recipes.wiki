@@ -50,8 +50,8 @@ conda config --remove channels rsignell --force
 
 ### Create the custom IOOS environment
 ```bash
-curl -o ioos_exact_req.txt https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req_exact_mac_osx.txt
-conda create --yes -n IOOS --file ioos_exact_req.txt python=2.7
+curl -o environment.yml https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml
+conda env create environment.yml
 source activate IOOS
 ```
 
