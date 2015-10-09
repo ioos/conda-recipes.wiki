@@ -12,7 +12,7 @@ export PATH=$HOME/miniconda/bin:$PATH
 conda update --yes conda
 ```
 
-### Add the IOOS binstar channel to your channel list
+### Add the IOOS anaconda channel to your channel list
 ```bash
 conda config --add channels ioos -f
 ```
@@ -27,26 +27,23 @@ and look at the channel URLs.    You should see the default channels from Contin
 
 ```bash
 Current conda install:
+
              platform : linux-64
-        conda version : 3.10.1
-  conda-build version : 1.8.2
-       python version : 2.7.9.final.0
-     requests version : 2.6.0
-     root environment : /usr/local/anaconda  (read only)
-  default environment : /usr/local/anaconda
-     envs directories : /home/gadar/.conda/envs
-                        /home/gadar/envs
-                        /usr/local/anaconda/envs
-        package cache : /home/gadar/.conda/envs/.pkgs
-                        /home/gadar/envs/.pkgs
-                        /usr/local/anaconda/pkgs
-         channel URLs : https://repo.continuum.io/pkgs/free/linux-64/
+        conda version : 3.18.1
+  conda-build version : 1.18.0
+       python version : 2.7.10.final.0
+     requests version : 2.7.0
+     root environment : $USER/miniconda  (writable)
+  default environment : $USER/miniconda
+     envs directories : $USER/miniconda/envs
+        package cache : $USER/miniconda/pkgs
+         channel URLs : https://conda.anaconda.org/t/<TOKEN>/ioos/linux-64/
+                        https://conda.anaconda.org/t/<TOKEN>/ioos/noarch/
+                        https://repo.continuum.io/pkgs/free/linux-64/
                         https://repo.continuum.io/pkgs/free/noarch/
                         https://repo.continuum.io/pkgs/pro/linux-64/
                         https://repo.continuum.io/pkgs/pro/noarch/
-                        https://conda.binstar.org/ioos/linux-64/
-                        https://conda.binstar.org/ioos/noarch/
-          config file : /home/gadar/.condarc
+          config file : $USER/.condarc
     is foreign system : False
 ```
 
