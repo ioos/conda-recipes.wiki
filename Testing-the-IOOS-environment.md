@@ -1,4 +1,4 @@
-1. Grab [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/aa12c2b5e8a448bda780) and [this example notebook](http://nbviewer.ipython.org/gist/rsignell-usgs/bd095130fbbbd4dc3539) by opening the link, and then clicking the download button in the upper right to save the notebook to your computer.  
+1. Grab use any of the notebooks available [here](http://nbviewer.ipython.org/github/ioos/conda-recipes/blob/master/index.ipynb). Once you a notebook that interests you you can download it using the upper right icon.  
 
 1. If you don't have the Anaconda launcher installed, type `conda install launcher` to install it.
 
@@ -11,3 +11,8 @@
 1. Import the downloaded notebooks.  You can drag the downloaded notebook onto the Notebook list, and then click "upload", or click on . 
 
 1. In the Notebook, click on `Cell=>All Output=>Clear` to clear the existing output, and then `Cell=>Run all` to see if the output is recreated.
+
+
+If you just want to test the environment click on the icon below.
+
+[![Binder](http://mybinder.org/badge.svg)](http://mybinder.org/repo/ioos/conda-recipes)
