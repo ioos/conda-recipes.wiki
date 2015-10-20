@@ -27,9 +27,7 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 1. Open an Anaconda command prompt window and see what directory you are in, e.g. `c:\programs\anaconda`.
 
-2. Download the [environment file](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) into this directory, and call it `environment.yml`.  You could do this by right-mouse clicking and saving the file, by cut and pasting the lines into a text editor, or if you are a windows command line fan, by starting PowerShell and typing the following command, substituting your anaconda directory in the name of the destination filename: 
-`(New-Object System.Net.WebClient).DownloadString("https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml")`
-
+2. Download the [environment file](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) into this directory, and call it `environment.yml`.  You could do this by right-mouse clicking and saving the file, or by cut and pasting the lines into a text editor and saving.
 
 3. In the Anaconda command prompt type:
 ```
