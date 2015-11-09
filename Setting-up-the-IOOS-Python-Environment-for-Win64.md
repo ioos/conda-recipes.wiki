@@ -2,9 +2,9 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 ###Install Anaconda (skip if you've already installed)
 
-1.  Go to [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/) and click the "download Anaconda" button.  You need to enter your email address.   The next step is choosing your installer.  Choose the `Windows 64-bit Python 2.7 Graphical Installer`.  (Don't click the `I WANT PYTHON3.4` button).
+1.  Go to [Anaconda for Windows](https://www.continuum.io/downloads#_windows) and under "Python 2.7", choose the 32 or 64 bit Graphical Installer.   (Don't select the `PYTHON3.5` installers).
 
-2. After downloading, run the install program, and choose either the "install just for me" or the "install for all users" option.  After successful install, go to "Start=>All Programs" and open the Anaconda folder.  
+2. After downloading, run the install program, and choose either the "install just for me" or the "install for all users" option.  If you want to run multiple versions of python on your computer, uncheck the boxes under "Advanced Options" when the installer gets to that step.  This prevents Anaconda from modifying your path or your windows registry information.  After successful install, go to "Start=>All Programs" and open the Anaconda folder.  
 
 3. Click on `Anaconda Command Prompt` to open an Anaconda Command Prompt Shell.
 
