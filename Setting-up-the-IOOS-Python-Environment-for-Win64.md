@@ -2,7 +2,7 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 ###Install Anaconda (skip if you've already installed)
 
-1.  Go to [Anaconda for Windows](https://www.continuum.io/downloads#_windows) and under "Python 2.7", choose the 32 or 64 bit Graphical Installer.   (Don't select the "PYTHON3.5" installers).
+1.  Go to [Anaconda for Windows](https://www.continuum.io/downloads#_windows) and under "Python 2.7", choose the 32 or 64 bit Graphical Installer.   (Don't select the "PYTHON3.5" installers.  Note that you still can create Python 3 environments, but choosing Python 2.7 as default is recommended because several packages in the IOOS stack are not Py3k compliant yet.)
 
 2. After downloading, run the install program, and choose either the "install just for me" or the "install for all users" option.  If you want to run multiple versions of python on your computer, uncheck the boxes under "Advanced Options" when the installer gets to that step.  This prevents Anaconda from modifying your path or your windows registry information.  After successful install, go to "Start=>All Programs" and open the Anaconda folder.  
 
