@@ -30,7 +30,7 @@ conda update --yes --all
 
 #### Windows
 Download the [environment.yml](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) by right clicking with the mouse and choosing
-`save as....`.
+`save as...`
 
 #### Linux and OSX command line
 ```bash
