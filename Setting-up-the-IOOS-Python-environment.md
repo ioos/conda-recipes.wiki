@@ -9,10 +9,7 @@ If for some reason the full Anaconda is preferred (e.g. the previously installed
 
 #### Windows
 Navigate to http://conda.pydata.org/miniconda.html and download the proper installer for you Windows platform (32 or 64 bits).
-We recommend to download the Python 2 version of miniconda.
-
-Note that you create Python 3 environments with a Python 2 installation and vice-versa,
-but the IOOS environment will be Python 2.7 anyway because not all package in the stack are Python 3 compliant.
+We recommend to download the Python 2 version of Miniconda as not all packages are Python 3-compliant yet, so the IOOS environment you create below is based on Python 2.   You can still create new Python 3 environments using the Python 2 verson of Miniconda, so you are not limiting yourself. 
 
 When installing you will be asked if you wish to make the Anaconda Python your default Python for Windows.
 If you do not have any other installation that is a good option.  If you want to keep multiple versions of python on your machine (e.g. ESRI-supplied python, or both 32 and 64 bit versions of Anaconda), then don't select the option to modify your path or modify your windows registry settings.
