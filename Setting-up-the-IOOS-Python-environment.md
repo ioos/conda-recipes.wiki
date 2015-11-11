@@ -2,7 +2,7 @@
 One approach for running Anaconda is to go to https://store.continuum.io/cshop/anaconda/ and download the Anaconda installer, which installs a large number of packages into the root environment.
 We prefer to download just a minimal Anaconda (Miniconda) and create our own environment using just the packages we need.  
 
-In addition, there is currently a [known bug] on Windows (https://groups.google.com/a/continuum.io/forum/#!topic/anaconda/w8jewHj2T1A) that prevents the full Anaconda distribution from working properly with custom environments, while the Miniconda installation is still working.
+In addition, there is currently a [known bug with the full Anaconda installer on Windows] (https://groups.google.com/a/continuum.io/forum/#!topic/anaconda/w8jewHj2T1A) that prevents the full Anaconda distribution from working properly with custom environments, while the Miniconda installation is still working.
 If for some reason the full Anaconda is preferred (e.g. the previously installed Anaconda just stopped working properly after update), there is a temporary [workaround](https://github.com/ioos/conda-recipes/issues/581#issuecomment-155606987) for that bug.
 
 ### Install Miniconda
