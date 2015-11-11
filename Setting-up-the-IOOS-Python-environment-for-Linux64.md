@@ -1,39 +1,75 @@
 ## Installing the IOOS Anaconda Environment
-One approach for running Anaconda is to go to https://store.continuum.io/cshop/anaconda/ and download the Anaconda installer\* for Linux,
-which installs a large number of packages into a default environment.
+One approach for running Anaconda is to go to https://store.continuum.io/cshop/anaconda/ and download the Anaconda installer\*,
+which installs a large number of packages into the root environment.
 We prefer to download just a minimal Anaconda (miniconda) and create our own environment using just the packages we need.
 
-\* There is a [known bug](https://groups.google.com/a/continuum.io/forum/#!topic/anaconda/w8jewHj2T1A) in the full Anaconda distribution preventing the environment to work properly.  Until that bug is fixed we recommend option (1).
+\* There is a [known bug](https://groups.google.com/a/continuum.io/forum/#!topic/anaconda/w8jewHj2T1A) in the full Anaconda distribution for Windows preventing the environment to work properly.
+Until that bug is fixed we recommend option (1).
 
-### Install Miniconda (with bash shell)
+### Install Miniconda
+
+#### Windows
+Navigate to http://conda.pydata.org/miniconda.html and download the proper installer for you Windows platform (32 or 64 bits).
+We recommend to download the Python 2 version of miniconda.
+Note that you create Python 3 environments with a Python 2 installation and vice-versa,
+but the IOOS environment will be Python 2.7 anyway because not all package in the stack are Python 3 compliant.
+When installing you will be asked if you wish to make the Anaconda Python your default Python for Windows.
+If you do not have any other installation that is a good option.
+
+
+#### Linux and OSX command line
 ```bash
 url=http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
-wget $url -O miniconda.sh
+curl $url -o miniconda.sh
 bash miniconda.sh -b
 export PATH=$HOME/miniconda/bin:$PATH
 conda update --yes --all
 ```
 
 ### Create the IOOS environment
+
+#### Windows
+Download the [environment.yml](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) by right clicking with the mouse and choosing
+`save as....`.
+
+#### Linux and OSX command line
 ```bash
-wget https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml
-conda env create environment.yml
-source activate IOOS
+url=https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml
+curl $url -o environment.yml
 ```
 
+#### All platforms
+Open a terminal Window where you saved the file and type the commands to create the environment and to activate it.
+```bash
+conda env create environment.yml
+source activate IOOS  # OSX and Linux
+activate IOOS  # Windows
+```
+
+(The environment.yml file is just a text file with the environment name,
+what channel we want to add,
+and the list of the software that will be installed.)
 
 ### Exiting the IOOS environment
-If you want to leave the IOOS environment and return to the default Anaconda environment, you can type
+If you want to leave the IOOS environment and return to the root Anaconda environment,
+you can type
 ```bash
-source deactivate
+source deactivate  # OSX and Linux
+deactivate  # Windows
 ```
 
-Remember to always add miniconda to the path and to activate the IOOS environment when starting a new shell session.
-You can add the line below to your `.bashrc` and make the IOOS environment default,
+Remember to always add miniconda to the path and to activate the IOOS environment when starting a new session.
+On Linux and OSX you can add the line below to your `.bashrc` and make the IOOS environment default,
 but that is not recommended! You might have other applications that relies on the default system Python.
+
 ```bash
 export PATH=$HOME/miniconda/bin:$PATH && source activate IOOS
 ```
+
+On Windows, if you chose to install the Anaconda distribution as your default Python,
+all you need to do is to activate the environment `activate IOOS`.
+If you chose to **not** add the Anaconda distribution as your default Python you will need to start it using the Anaconda terminal icon.
+
 
 ### Note about the channels
 When typing `conda info` you should see the default channel, from Continuum,
@@ -46,3 +82,10 @@ conda config --add channels defaults --force
 You can have mix-and-match more channels.
 However, bare in mind that packages can be inconsistent with each other and you might end up with an unstable environment.
 We recommend to keep the default channel + 1 other only.
+
+We also recommend to also display where the package is coming from using by setting the config option,
+```bash
+conda config --set show_channel_urls True
+```
+
+Hopefully that will be the [default behavior](https://github.com/conda/conda/pull/1771) in conda soon.
