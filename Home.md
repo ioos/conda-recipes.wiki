@@ -6,9 +6,7 @@ For IOOS python users, we recommend the
 as the easiest way to get all the custom packages needed to run the IOOS system tests.  [more info](https://github.com/ioos/conda-recipes/wiki/Why-we-use-and-recommend-Anaconda)
 
 ### Install
-* Install on [Linux 64-bit](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Python-environment-for-Linux64)
-* Install on [Windows 64-bit](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Python-Environment-for-Win64)
-* Install on [Mac OS X 64-bit](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Anaconda-Python-environment-for-MacOS64)
+* https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Python-environment
 
 ### Test
 * https://github.com/ioos/conda-recipes/wiki/Testing-the-IOOS-environment
