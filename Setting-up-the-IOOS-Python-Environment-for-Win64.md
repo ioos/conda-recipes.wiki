@@ -30,6 +30,7 @@ activate
 Now install these packages into the base environment by typing
 ```
 conda install launcher
+conda install console_shortcut
 ```
 
 
@@ -43,11 +44,6 @@ In the Anaconda command prompt type:
 ```
 conda env create environment.yml
 source activate IOOS
-conda install console_shortcut
-```
-and if you want Spyder as an IDE, you might also do:
-```
-conda install spyder
 ```
 
 ## Step 3. Test the Environment
