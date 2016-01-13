@@ -40,11 +40,15 @@ Open an Anaconda command prompt window and take note of what directory you are i
 
 Download the [environment file](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) into this directory, and call it `environment.yml`.  You could do this by right-mouse clicking and saving the file, or by cut and pasting the lines into a text editor and saving.   If windows added a `.txt` onto the file, rename it to `environment.yml`.
 
-In the Anaconda command prompt type:
+In the Anaconda command prompt create the IOOS environment by typing:
 ```
 conda env create environment.yml
-source activate IOOS
 ```
+And then start the launcher by typing
+```
+launcher
+```
+In the launcher, you can select your IOOS environment from the drop down menu at the top, and then install the notebook, and if you like, other applications like the IDE "spyder".
 
 ## Step 3. Test the Environment
 https://github.com/ioos/conda-recipes/wiki#test
