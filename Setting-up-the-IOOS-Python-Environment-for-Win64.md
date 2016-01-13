@@ -2,29 +2,52 @@ One of the nice things about Anaconda is that you can easily create and switch b
 
 ###Install Anaconda (skip if you've already installed)
 
-1.  Go to [Anaconda for Windows](https://www.continuum.io/downloads#_windows) and under "Python 2.7", choose the 32 or 64 bit Graphical Installer.   (Don't select the "PYTHON3.5" installers.  Note that you still can create Python 3 environments, but choosing Python 2.7 as default is recommended because several packages in the IOOS stack are not Py3k compliant yet.)
+There are basically two ways to install Anaconda.  The first is to install the full Anaconda distribution, which creates a base environment that contains a ton of packages that you may or may not need.  Since we will be building a custom environment that contains all the packages we need for IOOS work, we don't really need this.  The other option is to install miniconda, which installs a stripped down base environment, which is fine since we really don't use the base environment except for creating and manipulating our custom environments.   So installing the full Anaconda takes longer to download, takes up more room on your computer, but is slightly easier to install.  Miniconda takes less time and room on your disk, and is what we usually recommend.  But the choice is yours.
 
-2. After downloading, run the install program, and choose either the "install just for me" or the "install for all users" option.
+#### Install the Anaconda Distribution (Installation option 1)
+ environment for anything. 1.  Go to [Anaconda for Windows](https://www.continuum.io/downloads#_windows) and under "Python 2.7", choose the 32 or 64 bit Graphical Installer.   (Don't select the "PYTHON3.5" installers.  Note that you still can create Python 3 environments, but choosing Python 2.7 as default is recommended because several packages in the IOOS stack are not Py3k compliant yet.)
 
-If you want to run multiple versions of python on your computer, uncheck the boxes under "Advanced Options" when the installer gets to that step.  This prevents Anaconda from modifying your path or your windows registry information.  However, if you do want Anaconda to be your default Python leave that box checked.
+2. After downloading, run the install program, select "install just for me".  You will then be asked if you wish to make the Anaconda Python your default Python for Windows, adding anaconda to the path and modifying your registry settings. If you do not have any other installation that is a good option. If you want to keep multiple versions of python on your machine (e.g. ESRI-supplied python, or both 32 and 64 bit versions of Anaconda), then don't select the option to modify your path or modify your windows registry settings.
 
 After successful install, go to "Start &rarr; All Programs" and open the Anaconda folder.  
 
 3. Click on `Anaconda Command Prompt` to open an Anaconda Command Prompt Shell.
 
-4. Note what folder the Anaconda Command Prompt starts in.
+#### Install Miniconda (Installation option #2)
+
+Navigate to http://conda.pydata.org/miniconda.html and download the proper installer for you Windows platform (32 or 64 bits). We recommend to download the Python 2 version of Miniconda as not all packages are Python 3-compliant yet, so the IOOS environment you create below is based on Python 2. You can still create new Python 3 environments using the Python 2 verson of Miniconda, so you are not limiting yourself.
+
+After downloading, run the install program, select "install just for me".  You will then be asked if you wish to make the Anaconda Python your default Python for Windows, adding anaconda to the path and modifying your registry settings. If you do not have any other installation that is a good option. If you want to keep multiple versions of python on your machine (e.g. ESRI-supplied python, or both 32 and 64 bit versions of Anaconda), then don't select the option to modify your path or modify your windows registry settings.
+
+We now to need to get Anaconda2 to show up on the start menu.  Open a command prompt, cd to the Miniconda scripts directory.  For example:
+```
+cd C:\Users\rsignell\AppData\Local\Continuum\Miniconda2\Scripts`
+```
+In this directory, you can activate the base environment by typing in your command prompt:
+```
+activate
+```
+Now install these packages into the base environment by typing
+```
+conda install launcher
+```
 
 
 ### Create a new custom ioos environment
 
-1. Open an Anaconda command prompt window and see what directory you are in, e.g. `c:\programs\anaconda`.
+1. Open an Anaconda command prompt window and take note of what directory you are in.
 
-2. Download the [environment file](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) into this directory, and call it `environment.yml`.  You could do this by right-mouse clicking and saving the file, or by cut and pasting the lines into a text editor and saving.
+2. Download the [environment file](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) into this directory, and call it `environment.yml`.  You could do this by right-mouse clicking and saving the file, or by cut and pasting the lines into a text editor and saving.   If windows added a `.txt` onto the file, rename it to `environment.yml`.
 
 3. In the Anaconda command prompt type:
 ```
 conda env create environment.yml
 source activate IOOS
+conda install console_shortcut
+```
+and if you want Spyder as an IDE, you might also do:
+```
+conda install spyder
 ```
 
 ### Test the Environment
