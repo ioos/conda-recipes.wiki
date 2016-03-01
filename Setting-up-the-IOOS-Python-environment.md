@@ -48,6 +48,8 @@ activate IOOS  # Windows
 what channel we want to add,
 and the list of the software that will be installed.)
 
+(You may have to specify the path for `activate`; e.g. for OSX `source /Users/username/miniconda2/bin/activate IOOS`)
+
 ### Exiting the IOOS environment
 If you want to leave the IOOS environment and return to the root Anaconda environment,
 you can type
