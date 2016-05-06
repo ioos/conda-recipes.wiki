@@ -1,3 +1,0 @@
-* When rebuilding something with the same version we need to increment the build number in the meta.yaml.  That will ensure the installation of the new version, rather than just what is sitting around in their cache.
-* To avoid the package cache we can add a -f to the install to force downloading, like: `conda install iris -f`
-* `conda build iris` will automatically build all the other dependencies (biggus, pyke, cartopy) if it finds a recipe for the requirement at the same directory level.
