@@ -20,7 +20,7 @@ If you do not have any other installation that is a good option.  If you want to
 url=http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
 curl $url -o miniconda.sh
 bash miniconda.sh -b
-export PATH=$HOME/miniconda/bin:$PATH
+export PATH=$HOME/miniconda2/bin:$PATH
 conda update --yes --all
 ```
 
