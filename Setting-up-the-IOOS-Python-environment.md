@@ -43,6 +43,10 @@ conda env create environment.yml
 source activate IOOS  # OSX and Linux
 activate IOOS  # Windows
 ```
+If the above command doesn't work, try:
+```bash
+conda env create --file environment.yml
+```
 
 (The environment.yml file is just a text file with the environment name,
 what channel we want to add,
